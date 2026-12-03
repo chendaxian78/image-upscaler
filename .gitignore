@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.part
+models/
+*.onnx
+.cache/
